@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Environment
+.env
+.env.local
+
+# Native
+ios/
+android/
+
+# IDE
+.idea/
+.vscode/
+*.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
